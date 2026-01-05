@@ -1,0 +1,10 @@
+/vendor/
+/storage/logs/
+config/env.php
+.DS_Store
+*.log
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
